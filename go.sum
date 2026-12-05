@@ -1,5 +1,5 @@
-github.com/golem-mc/golem v0.2.1-0.20261205021949-f8beceea9906 h1:sYvTKjaXdfB2odLyNaWkGn589vpPQg5/ZKLCDNnX7Zs=
-github.com/golem-mc/golem v0.2.1-0.20261205021949-f8beceea9906/go.mod h1:y/TksbWCxWruPZsCbmbmP6V6B6EMBmOyWxhHLyrUU1c=
+github.com/golem-mc/golem v0.2.1-0.20261205044756-d86d57b96d4f h1:Ihba06udCSUlRpMpacAQn9X824tBVbFGdJMqk2YYTBo=
+github.com/golem-mc/golem v0.2.1-0.20261205044756-d86d57b96d4f/go.mod h1:y/TksbWCxWruPZsCbmbmP6V6B6EMBmOyWxhHLyrUU1c=
 github.com/golem-mc/vault v0.1.0 h1:46in39L5WfQMrVXFg/Ft/uqsmJjXIyEXZ4in644495w=
 github.com/golem-mc/vault v0.1.0/go.mod h1:rJtZ5F+MPmdpzl6PCSrbDgqsjrl7wfX51j5eHvR8+x8=
 github.com/google/uuid v1.6.0 h1:NIvaJDMOsjHA8n1jAhLSgzrAzy1Hgr+hNrb57e+94F0=
