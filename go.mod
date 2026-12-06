@@ -3,7 +3,7 @@ module github.com/golem-mc/essentials
 go 1.27.4
 
 require (
-	github.com/golem-mc/golem v0.2.1-0.20261205044756-d86d57b96d4f
+	github.com/golem-mc/golem v0.2.1-0.20261206013557-392ca47ce52b
 	github.com/golem-mc/vault v0.1.0
 	github.com/google/uuid v1.6.0
 	github.com/shopspring/decimal v1.6.0
