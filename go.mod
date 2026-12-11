@@ -3,7 +3,7 @@ module github.com/golem-mc/essentials
 go 1.27.5
 
 require (
-	github.com/golem-mc/golem v0.2.1-0.20261209025009-bf626c7fc418
+	github.com/golem-mc/golem v0.2.1-0.20261210231226-06ba38a25f18
 	github.com/golem-mc/vault v0.1.0
 	github.com/google/uuid v1.6.0
 	github.com/shopspring/decimal v1.6.0
@@ -15,9 +15,9 @@ require (
 	github.com/magiconair/properties v1.19.0 // indirect
 	github.com/pierrec/lz4/v4 v4.1.35 // indirect
 	go.yaml.in/yaml/v4 v4.0.0 // indirect
-	golang.org/x/mod v0.43.0 // indirect
-	golang.org/x/sys v0.50.0 // indirect
-	golang.org/x/term v0.48.0 // indirect
+	golang.org/x/mod v0.44.0 // indirect
+	golang.org/x/sys v0.51.0 // indirect
+	golang.org/x/term v0.49.0 // indirect
 )
 
 tool github.com/golem-mc/golem/launcher
