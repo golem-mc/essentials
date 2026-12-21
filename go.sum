@@ -1,5 +1,5 @@
-github.com/golem-mc/golem v0.2.1-0.20261214214435-8c4d150ee450 h1:k/Q86XR+oP7jHlvHOddGqHAUyFQVqoyNUqYPuwWaSzM=
-github.com/golem-mc/golem v0.2.1-0.20261214214435-8c4d150ee450/go.mod h1:miuJ9CPtcKlrttolGGGapPwacrQgEBPzzpUpm0NeMn8=
+github.com/golem-mc/golem v0.2.1-0.20261220212420-9097e2815b51 h1:jDk7R/Er9sRG6QCQSVcRB6X4HCgZMOu78cWLi0Hq3vo=
+github.com/golem-mc/golem v0.2.1-0.20261220212420-9097e2815b51/go.mod h1:Vr823MArlmfc2kPI2ew11u5wqcWrnyo/Q/hF1KwN0DQ=
 github.com/golem-mc/vault v0.1.0 h1:46in39L5WfQMrVXFg/Ft/uqsmJjXIyEXZ4in644495w=
 github.com/golem-mc/vault v0.1.0/go.mod h1:rJtZ5F+MPmdpzl6PCSrbDgqsjrl7wfX51j5eHvR8+x8=
 github.com/google/uuid v1.6.0 h1:NIvaJDMOsjHA8n1jAhLSgzrAzy1Hgr+hNrb57e+94F0=
@@ -8,8 +8,8 @@ github.com/klauspost/compress v1.20.5 h1:rJj5VjH4xQxbnLphg6eqUcDxRFCw1jpMdDY9qXl
 github.com/klauspost/compress v1.20.5/go.mod h1:LUdAzn7YLVvxLpc7y3V1m40wESHTgc1422pwwBSKYuI=
 github.com/magiconair/properties v1.19.0 h1:shofNejAT+q4PUkv+Y9Z0pr66Vg6eY+MIAIdiK2mDh0=
 github.com/magiconair/properties v1.19.0/go.mod h1:Dhd985XPs7jluiymwWYZ0G4Z61jb3vdS329zhj2hYo0=
-github.com/pierrec/lz4/v4 v4.1.35 h1:gb6cKNrUwWd1R9W3Vo5o+ahQ61JgPMQmNJQqPkmrW7I=
-github.com/pierrec/lz4/v4 v4.1.35/go.mod h1:R7aiqKav9M7+k1JW19D7y7rcavDvw9Te/YTdFJyNXBs=
+github.com/pierrec/lz4/v4 v4.2.0 h1:2H7H6la+rnH1saHFGCLfLrBebIki/TENdfOSCJwu21Y=
+github.com/pierrec/lz4/v4 v4.2.0/go.mod h1:R7aiqKav9M7+k1JW19D7y7rcavDvw9Te/YTdFJyNXBs=
 github.com/shopspring/decimal v1.6.0 h1:DcTwjCj4tJPLuGZYsR9W0hyX9pQwMIkdo26Ig1T9xX4=
 github.com/shopspring/decimal v1.6.0/go.mod h1:gawqmDU56v4yIKSwfBSFip1HdCCXN8/+DMd9qYNcwME=
 go.yaml.in/yaml/v4 v4.0.0 h1:/LG1pNO84Z4l603j/xMn69CcS5OYhMQ/f7l2LoQUGuw=
